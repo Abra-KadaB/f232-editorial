@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abra-kadab.github.io/f232-editorial/sitemap.xml
